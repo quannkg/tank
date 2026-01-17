@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gunny LAN Prototype</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <header>
+        <h1>Gunny LAN Demo</h1>
+        <p>
+          WS URL:
+          <span id="ws-url"></span>
+        </p>
+        <p id="status">Connecting…</p>
+      </header>
+      <section class="controls">
+        <div class="room-controls">
+          <input id="player-name" placeholder="Your name" />
+          <button id="create-room">Create Room</button>
+          <input id="room-id" placeholder="Room ID" />
+          <button id="join-room">Join Room</button>
+        </div>
+        <div class="shot-controls">
+          <label>
+            Angle
+            <input type="range" id="angle" min="0" max="90" value="45" />
+            <span id="angle-value">45</span>°
+          </label>
+          <label>
+            Power
+            <input type="range" id="power" min="0" max="2000" value="0" disabled />
+            <span id="power-value">0</span>
+          </label>
+          <button id="shoot" disabled>Shoot</button>
+          <button id="replay" disabled>Replay</button>
+        </div>
+        <div class="info">
+          <p>Room: <span id="room-label">—</span></p>
+          <p>You are player <span id="player-index">?</span></p>
+          <p>Turn: <span id="turn-info">—</span></p>
+          <p>Wind: <span id="wind-info">0</span></p>
+          <p>Stamina: <span id="stamina-info">100</span></p>
+        </div>
+      </section>
+      <div class="main-content">
+        <canvas id="game" width="1200" height="500"></canvas>
+        <section class="chat-panel">
+          <div id="chat-log"></div>
+          <div class="chat-input">
+            <input id="chat-text" placeholder="Nhập tin nhắn..." maxlength="240" />
+            <button id="chat-send">Send</button>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# FastAPI/uvicorn runtime files
+*.log
+*.sqlite3
+
+# Node/JS artifacts
+client/node_modules/
+client/dist/
+client/.cache/
+*.tsbuildinfo
+
+# Environment & config
+.env
+.env.*
+!.env.example
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Docker/compose overrides
+docker/*.local.yml

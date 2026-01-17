@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #121219;
+  color: #f5f5f5;
+}
+
+.layout {
+  padding: 12px;
+}
+
+header {
+  margin-bottom: 12px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+  background: #1d1d28;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.room-controls,
+.shot-controls,
+.info {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+input,
+button {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #333;
+  background: #2a2a37;
+  color: #f5f5f5;
+}
+
+button {
+  cursor: pointer;
+  background: #3b67ff;
+  border: none;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.charging {
+  animation: charging 0.8s linear infinite;
+  background: #f59f00;
+}
+
+@keyframes charging {
+  0% {
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(255, 255, 120, 0.8);
+  }
+  100% {
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.2);
+  }
+}
+
+.main-content {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+#game {
+  border: 1px solid #333;
+  width: 100%;
+  max-width: 1200px;
+  display: block;
+  background: #0b0b14;
+  flex: 1;
+}
+
+.chat-panel {
+  background: #1d1d28;
+  border-radius: 6px;
+  padding: 10px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+}
+
+#chat-log {
+  flex: 1;
+  overflow-y: auto;
+  background: #10101a;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+#chat-log .chat-entry {
+  margin-bottom: 4px;
+}
+
+#chat-log .chat-entry span.user {
+  margin-right: 6px;
+}
+
+.user-self {
+  color: #6ec1ff;
+}
+
+.user-opponent {
+  color: #ff6b9c;
+}
+
+.user-world {
+  color: #ffffff;
+}
+
+.chat-input {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.chat-input input {
+  flex: 1;
+}
